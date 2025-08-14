@@ -5,8 +5,9 @@ It bridges the gap between vehicle buyers, sellers, and renters with an **immers
 
 ---
 
-<img src="assets/carnova-logo.png" alt="CarNova Logo" width="200"/>
-
+<p align="center">
+  <img src="assets/carnova-logo.png" alt="CarNova Logo" width="200"/>
+</p>
 
 ## 🌟 Overview
 
