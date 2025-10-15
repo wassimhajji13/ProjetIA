@@ -1,0 +1,39 @@
+﻿# ===============================
+# BACKEND (Spring Boot)
+# ===============================
+carnova/target/
+carnova/.idea/
+carnova/.mvn/
+carnova/*.iml
+carnova/*.log
+
+# ===============================
+# FRONTEND (Angular)
+# ===============================
+angular stage/carnova-front/node_modules/
+angular stage/carnova-front/dist/
+angular stage/carnova-front/.angular/
+angular stage/carnova-front/.env
+angular stage/carnova-front/package-lock.json
+
+# ===============================
+# SYSTEM / IDE FILES
+# ===============================
+*.class
+*.iml
+*.log
+*.DS_Store
+Thumbs.db
+
+# ===============================
+# ARCHIVES / BUILD FILES
+# ===============================
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.jar
+*.war
+*.mp4
+*.exe
+*.7z
